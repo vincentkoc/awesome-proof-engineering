@@ -31,6 +31,7 @@ It covers proof assistants and their libraries, proof repair and automation, mac
 - [Metamath](https://us.metamath.org/) - Minimalist proof language with a large database of formally verified mathematics.
 - [Mizar](https://mizar.uwb.edu.pl/) - Proof checker with a declarative proof language and the Mizar Mathematical Library.
 - [PVS](https://pvs.csl.sri.com/) - Mechanized environment for formal specification and verification from SRI.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 - [Rocq Prover](https://rocq-prover.org/) - Interactive theorem prover formerly known as Coq, used for verified software and formalized mathematics.
 
 ## Lean and Mathlib
